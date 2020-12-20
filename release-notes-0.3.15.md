@@ -1,47 +1,54 @@
 ## 0.3.15
 
-* **date/time**: 2020-12-18 17:14:43.038451
-* **release**: not ready yet
+* **date/time**: 2020-12-20 13:26:53.901075
+* **release**: [0.3.15](https://github.com/bluesky/hklpy/releases/tag/v0.3.15)
 * **documentation**: https://blueskyproject.io/hklpy/
 * **milestone**: [0.3.15](https://api.github.com/repos/bluesky/hklpy/milestones/3)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
-[Pull Requests](#pull-requests) | 17
-[Issues](#issues) | 16
-[Commits](#commits) | 249
+[New Tags](#tags) | 1
+[Pull Requests](#pull-requests) | 18
+[Issues](#issues) | 20
+[Commits](#commits) | 250
 
 ### Tags
 
--- none --
+tag | date | commit
+-----  |  -----  |  -----
+[v0.3.15](https://github.com/bluesky/hklpy/releases/tag/v0.3.15) | 2020-12-20 | [05aa6fa](https://github.com/bluesky/hklpy/commit/05aa6fa62c53c35a391ce074cc31cc85007cc0da)
 
 ### Pull Requests
 
 pull request | date | state | title
 -----  |  -----  |  -----  |  -----
-[#60](https://github.com/bluesky/hklpy/pull/60) | 2020-12-18 | merged | publish docs at blueskyproject.io
-[#58](https://github.com/bluesky/hklpy/pull/58) | 2020-12-18 | merged | restore tmate workflow
-[#54](https://github.com/bluesky/hklpy/pull/54) | 2020-12-18 | merged | move CI from travis to Github Actions
-[#52](https://github.com/bluesky/hklpy/pull/52) | 2020-12-18 | merged | Update the examples
-[#45](https://github.com/bluesky/hklpy/pull/45) | 2020-12-18 | merged | Diffractometer needs custom check_value()
-[#44](https://github.com/bluesky/hklpy/pull/44) | 2020-12-18 | merged | add energy features to Diffractometer base class
-[#41](https://github.com/bluesky/hklpy/pull/41) | 2020-12-18 | merged | show how to connect  energy from local controls
-[#39](https://github.com/bluesky/hklpy/pull/39) | 2020-12-18 | merged | CI/DOC: do not overwrite index.html in bluesky/bluesky.github.io
-[#38](https://github.com/bluesky/hklpy/pull/38) | 2020-12-18 | merged | resolve documentation problem in `hkl.diffract`
-[#36](https://github.com/bluesky/hklpy/pull/36) | 2020-12-18 | merged | CI/DOC: Use main branch if no tags
-[#35](https://github.com/bluesky/hklpy/pull/35) | 2020-12-18 | merged | CI: Build and publish docs
-[#34](https://github.com/bluesky/hklpy/pull/34) | 2020-12-18 | merged | Refresh travis
-[#32](https://github.com/bluesky/hklpy/pull/32) | 2020-12-18 | merged | move tests directory into hkl so it does not install out of package
-[#28](https://github.com/bluesky/hklpy/pull/28) | 2020-12-18 | merged | unit test uses wavelength (tardis simulator)
-[#23](https://github.com/bluesky/hklpy/pull/23) | 2020-12-18 | merged | wavelength units should be angstrom
-[#21](https://github.com/bluesky/hklpy/pull/21) | 2020-12-18 | merged | prepare sphinx documentation
-[#19](https://github.com/bluesky/hklpy/pull/19) | 2020-12-18 | closed | wavelength units should be angstrom
+[#73](https://github.com/bluesky/hklpy/pull/73) | 2020-12-20 | merged | start the release notes
+[#60](https://github.com/bluesky/hklpy/pull/60) | 2020-12-19 | merged | publish docs at blueskyproject.io
+[#58](https://github.com/bluesky/hklpy/pull/58) | 2020-12-19 | merged | restore tmate workflow
+[#54](https://github.com/bluesky/hklpy/pull/54) | 2020-12-19 | merged | move CI from travis to Github Actions
+[#52](https://github.com/bluesky/hklpy/pull/52) | 2020-12-19 | merged | Update the examples
+[#45](https://github.com/bluesky/hklpy/pull/45) | 2020-12-19 | merged | Diffractometer needs custom check_value()
+[#44](https://github.com/bluesky/hklpy/pull/44) | 2020-12-19 | merged | add energy features to Diffractometer base class
+[#41](https://github.com/bluesky/hklpy/pull/41) | 2020-12-19 | merged | show how to connect  energy from local controls
+[#39](https://github.com/bluesky/hklpy/pull/39) | 2020-12-20 | merged | CI/DOC: do not overwrite index.html in bluesky/bluesky.github.io
+[#38](https://github.com/bluesky/hklpy/pull/38) | 2020-12-19 | merged | resolve documentation problem in `hkl.diffract`
+[#36](https://github.com/bluesky/hklpy/pull/36) | 2020-12-20 | merged | CI/DOC: Use main branch if no tags
+[#35](https://github.com/bluesky/hklpy/pull/35) | 2020-12-20 | merged | CI: Build and publish docs
+[#34](https://github.com/bluesky/hklpy/pull/34) | 2020-12-20 | merged | Refresh travis
+[#32](https://github.com/bluesky/hklpy/pull/32) | 2020-12-19 | merged | move tests directory into hkl so it does not install out of package
+[#28](https://github.com/bluesky/hklpy/pull/28) | 2020-12-19 | merged | unit test uses wavelength (tardis simulator)
+[#23](https://github.com/bluesky/hklpy/pull/23) | 2020-12-19 | merged | wavelength units should be angstrom
+[#21](https://github.com/bluesky/hklpy/pull/21) | 2020-12-19 | merged | prepare sphinx documentation
+[#19](https://github.com/bluesky/hklpy/pull/19) | 2020-12-19 | closed | wavelength units should be angstrom
 
 ### Issues
 
 issue | date | title
 -----  |  -----  |  -----
+[#77](https://github.com/bluesky/hklpy/issues/77) | 2020-12-20 | Missing required package meta-data
+[#76](https://github.com/bluesky/hklpy/issues/76) | 2020-12-20 | update badges to match ophyd
+[#74](https://github.com/bluesky/hklpy/issues/74) | 2020-12-20 | no version number available from import!!!
+[#71](https://github.com/bluesky/hklpy/issues/71) | 2020-12-20 | Add release history per release process
 [#59](https://github.com/bluesky/hklpy/issues/59) | 2020-12-18 | add GH Actions workflow to publish the docs
 [#69](https://github.com/bluesky/hklpy/issues/69) | 2020-12-18 | URLs to view examples notebooks
 [#57](https://github.com/bluesky/hklpy/issues/57) | 2020-12-18 | Make new examples for the documentation
@@ -63,6 +70,17 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[05aa6fa](https://github.com/bluesky/hklpy/commit/05aa6fa62c53c35a391ce074cc31cc85007cc0da) | 2020-12-20 | REL: v0.3.15
+[5222584](https://github.com/bluesky/hklpy/commit/522258439eb7af45c07fc6de1ab8f0d959128305) | 2020-12-20 | MNT #70 add valid maintaner_email
+[d6cf2e2](https://github.com/bluesky/hklpy/commit/d6cf2e25dab2b30c5c4b0aeec24406b773a88acc) | 2020-12-20 | REL: v0.3.15
+[0833588](https://github.com/bluesky/hklpy/commit/0833588b2d049fbfb97a59cb4e8f79dc15e3458f) | 2020-12-20 | FIX #77
+[101b8ea](https://github.com/bluesky/hklpy/commit/101b8ea00cb6c9d082ef4ffd322aac6faca70853) | 2020-12-20 | REL: v0.3.15
+[040766d](https://github.com/bluesky/hklpy/commit/040766d9d8b90ddbd9685ee30304f62afc03b4d8) | 2020-12-20 | DOC #76 all badges in the table now
+[fff29e9](https://github.com/bluesky/hklpy/commit/fff29e9e6431fa507935c34c8e37df843ca62889) | 2020-12-20 | DOC #76 update project badges
+[261dbd9](https://github.com/bluesky/hklpy/commit/261dbd941f44bc0ffd915dc0362bad1b40550a13) | 2020-12-20 | Merge pull request #73 from bluesky/71-release_history
+[ff8b1cc](https://github.com/bluesky/hklpy/commit/ff8b1cceee72ab895a09ee7f505c47adc02736e3) | 2020-12-20 | fix #74 provide version in package
+[ca2ca51](https://github.com/bluesky/hklpy/commit/ca2ca5187056760a9bd15d02332a2321778b8743) | 2020-12-20 | MNT #73 add spec2nexus
+[b2652eb](https://github.com/bluesky/hklpy/commit/b2652eb57e4ccc632ad2a1891bb5bf2c641810aa) | 2020-12-18 | DOC #72 start the release notes
 [af44b06](https://github.com/bluesky/hklpy/commit/af44b064f4c5414be43edbb20f712c2ac53ac973) | 2020-12-18 | fixes #69
 [6a94d2f](https://github.com/bluesky/hklpy/commit/6a94d2f78a399fcbe54154562e3957f54b46822e) | 2020-12-18 | Merge pull request #52 from bluesky/24-examples
 [eb81c1c](https://github.com/bluesky/hklpy/commit/eb81c1cc148259ec7f50865ee6ba816c3ca5d3b8) | 2020-12-18 | remove travis configuration resources
@@ -302,13 +320,3 @@ commit | date | message
 [c2a4676](https://github.com/bluesky/hklpy/commit/c2a467601fe01c1ee29c0393014c4a71e2f2b347) | 2020-09-02 | Merge pull request #21 from bluesky/20-sphinx-docs
 [f28b48b](https://github.com/bluesky/hklpy/commit/f28b48b263d819e0c6f6e97be978158518c86174) | 2020-09-02 | DOC #20
 [abcf2d9](https://github.com/bluesky/hklpy/commit/abcf2d9a5257502aefcee81bae3dd1dcaf3fe6f6) | 2020-09-02 | DOC #20
-[a4d7e1c](https://github.com/bluesky/hklpy/commit/a4d7e1c5b0781ad593c00a15466768b074506ba3) | 2020-09-02 | DOC #20 intersphinx URL
-[8ae5cd2](https://github.com/bluesky/hklpy/commit/8ae5cd2058588e00cc32ebef4df0db2981a6883b) | 2020-09-02 | DOC #20 imports for sphinx
-[f23996d](https://github.com/bluesky/hklpy/commit/f23996d022a7745dac194aaa0cf8f19af41c59f3) | 2020-09-02 | DOC #20 per review
-[7a6ea51](https://github.com/bluesky/hklpy/commit/7a6ea5175cf365ffc6b76c7bc6a7b432ed06d4cf) | 2020-09-02 | DOC #20 remove trailing whitespace
-[54564ba](https://github.com/bluesky/hklpy/commit/54564bae51b9016b6e0ebf0c5ef9387fdbdbdd7f) | 2020-03-04 | MNT #20 get sphinx working again
-[03e50ae](https://github.com/bluesky/hklpy/commit/03e50ae07a217a260ba3f393aa5b5079b7ea36c5) | 2020-03-04 | MNT #20 expose the existing doc strings
-[0aafe19](https://github.com/bluesky/hklpy/commit/0aafe196331421a7877a15521d812b6bd7fdd4ad) | 2020-03-04 | MNT #20 sphinx references
-[8192c00](https://github.com/bluesky/hklpy/commit/8192c00c84b090b5593b1bb8c0bec4b7a8357108) | 2020-03-04 | MNT #20 placeholder
-[340bcce](https://github.com/bluesky/hklpy/commit/340bcce1dffae1940a86292cf716328ccd4db96f) | 2020-03-04 | update the README
-[0c1d155](https://github.com/bluesky/hklpy/commit/0c1d155c1655fe4c82913249c665253e6c93347d) | 2020-03-04 | ignore VS Code ramblings
