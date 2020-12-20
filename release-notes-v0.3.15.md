@@ -1,7 +1,7 @@
 ## 0.3.15
 
 * **date/time**: 2020-12-20 13:26:53.901075
-* **release**: [0.3.15](https://github.com/bluesky/hklpy/releases/tag/v0.3.15)
+* **release**: [v0.3.15](https://github.com/bluesky/hklpy/releases/tag/v0.3.15)
 * **documentation**: https://blueskyproject.io/hklpy/
 * **milestone**: [0.3.15](https://api.github.com/repos/bluesky/hklpy/milestones/3)
 
