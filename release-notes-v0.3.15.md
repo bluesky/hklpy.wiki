@@ -1,8 +1,8 @@
 ## 0.3.15
 
-* **date/time**: 2020-12-20 13:26:53.901075
+* **date/time**: 2020-12-20 17:42:43.069540
 * **release**: [v0.3.15](https://github.com/bluesky/hklpy/releases/tag/v0.3.15)
-* **documentation**: https://blueskyproject.io/hklpy/
+* **documentation**: https://blueskyproject.io/hklpy
 * **milestone**: [0.3.15](https://api.github.com/repos/bluesky/hklpy/milestones/3)
 
 section | quantity
@@ -23,23 +23,23 @@ tag | date | commit
 pull request | date | state | title
 -----  |  -----  |  -----  |  -----
 [#73](https://github.com/bluesky/hklpy/pull/73) | 2020-12-20 | merged | start the release notes
-[#60](https://github.com/bluesky/hklpy/pull/60) | 2020-12-19 | merged | publish docs at blueskyproject.io
-[#58](https://github.com/bluesky/hklpy/pull/58) | 2020-12-19 | merged | restore tmate workflow
-[#54](https://github.com/bluesky/hklpy/pull/54) | 2020-12-19 | merged | move CI from travis to Github Actions
-[#52](https://github.com/bluesky/hklpy/pull/52) | 2020-12-19 | merged | Update the examples
-[#45](https://github.com/bluesky/hklpy/pull/45) | 2020-12-19 | merged | Diffractometer needs custom check_value()
-[#44](https://github.com/bluesky/hklpy/pull/44) | 2020-12-19 | merged | add energy features to Diffractometer base class
-[#41](https://github.com/bluesky/hklpy/pull/41) | 2020-12-19 | merged | show how to connect  energy from local controls
-[#39](https://github.com/bluesky/hklpy/pull/39) | 2020-12-20 | merged | CI/DOC: do not overwrite index.html in bluesky/bluesky.github.io
-[#38](https://github.com/bluesky/hklpy/pull/38) | 2020-12-19 | merged | resolve documentation problem in `hkl.diffract`
-[#36](https://github.com/bluesky/hklpy/pull/36) | 2020-12-20 | merged | CI/DOC: Use main branch if no tags
-[#35](https://github.com/bluesky/hklpy/pull/35) | 2020-12-20 | merged | CI: Build and publish docs
-[#34](https://github.com/bluesky/hklpy/pull/34) | 2020-12-20 | merged | Refresh travis
-[#32](https://github.com/bluesky/hklpy/pull/32) | 2020-12-19 | merged | move tests directory into hkl so it does not install out of package
-[#28](https://github.com/bluesky/hklpy/pull/28) | 2020-12-19 | merged | unit test uses wavelength (tardis simulator)
-[#23](https://github.com/bluesky/hklpy/pull/23) | 2020-12-19 | merged | wavelength units should be angstrom
-[#21](https://github.com/bluesky/hklpy/pull/21) | 2020-12-19 | merged | prepare sphinx documentation
-[#19](https://github.com/bluesky/hklpy/pull/19) | 2020-12-19 | closed | wavelength units should be angstrom
+[#60](https://github.com/bluesky/hklpy/pull/60) | 2020-12-12 | merged | publish docs at blueskyproject.io
+[#58](https://github.com/bluesky/hklpy/pull/58) | 2020-12-10 | merged | restore tmate workflow
+[#54](https://github.com/bluesky/hklpy/pull/54) | 2020-12-03 | merged | move CI from travis to Github Actions
+[#52](https://github.com/bluesky/hklpy/pull/52) | 2020-12-18 | merged | Update the examples
+[#45](https://github.com/bluesky/hklpy/pull/45) | 2020-10-24 | merged | Diffractometer needs custom check_value()
+[#44](https://github.com/bluesky/hklpy/pull/44) | 2020-11-02 | merged | add energy features to Diffractometer base class
+[#41](https://github.com/bluesky/hklpy/pull/41) | 2020-10-03 | merged | show how to connect  energy from local controls
+[#39](https://github.com/bluesky/hklpy/pull/39) | 2020-09-29 | merged | CI/DOC: do not overwrite index.html in bluesky/bluesky.github.io
+[#38](https://github.com/bluesky/hklpy/pull/38) | 2020-09-29 | merged | resolve documentation problem in `hkl.diffract`
+[#36](https://github.com/bluesky/hklpy/pull/36) | 2020-09-29 | merged | CI/DOC: Use main branch if no tags
+[#35](https://github.com/bluesky/hklpy/pull/35) | 2020-09-28 | merged | CI: Build and publish docs
+[#34](https://github.com/bluesky/hklpy/pull/34) | 2020-09-28 | merged | Refresh travis
+[#32](https://github.com/bluesky/hklpy/pull/32) | 2020-09-28 | merged | move tests directory into hkl so it does not install out of package
+[#28](https://github.com/bluesky/hklpy/pull/28) | 2020-09-26 | merged | unit test uses wavelength (tardis simulator)
+[#23](https://github.com/bluesky/hklpy/pull/23) | 2020-09-26 | merged | wavelength units should be angstrom
+[#21](https://github.com/bluesky/hklpy/pull/21) | 2020-09-02 | merged | prepare sphinx documentation
+[#19](https://github.com/bluesky/hklpy/pull/19) | 2020-09-28 | closed | wavelength units should be angstrom
 
 ### Issues
 
