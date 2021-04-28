@@ -1,25 +1,31 @@
-## v0.3.16 (pre-release notes)
+## v0.3.16
 
-* **date/time**: 2021-04-27 16:53:13.159080
+* **date/time**: 2021-04-28 12:39:24.663763
 * **release**: [v0.3.16](https://github.com/bluesky/hklpy/releases/tag/v0.3.16)
 * **documentation**: https://blueskyproject.io/hklpy
 * **milestone**: [v0.3.16](https://api.github.com/repos/bluesky/hklpy/milestones/4)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
-[Pull Requests](#pull-requests) | 27
+[New Tags](#tags) | 3
+[Pull Requests](#pull-requests) | 28
 [Issues](#issues) | 35
-[Commits](#commits) | 175
+[Commits](#commits) | 182
 
 ### Tags
 
--- none --
+tag | date | commit
+-----  |  -----  |  -----
+[v0.3.16](https://github.com/bluesky/hklpy/releases/tag/v0.3.16) | 2021-04-28 | [af126bd](https://github.com/bluesky/hklpy/commit/af126bdc60cca472a9fd3d4774555d77f8e341dc)
+[v0.3.16rc2](https://github.com/bluesky/hklpy/releases/tag/v0.3.16rc2) | 2021-04-28 | [23a586c](https://github.com/bluesky/hklpy/commit/23a586c57ebd465ab04ea456e5344c8900fe0536)
+[v0.3.16rc1](https://github.com/bluesky/hklpy/releases/tag/v0.3.16rc1) | 2021-04-28 | [fe4591c](https://github.com/bluesky/hklpy/commit/fe4591c673320cbc70b997861d28af3319672ad2)
+
 
 ### Pull Requests
 
 pull request | date | state | title
 -----  |  -----  |  -----  |  -----
+[#135](https://github.com/bluesky/hklpy/pull/135) | 2021-04-28 | merged | DOC prep for v0.3.16 release
 [#134](https://github.com/bluesky/hklpy/pull/134) | 2021-04-27 | merged | FIX empty docstring for lint
 [#130](https://github.com/bluesky/hklpy/pull/130) | 2021-04-27 | merged | update example notebooks, move in hkl, rel_scan, use SimMixin
 [#129](https://github.com/bluesky/hklpy/pull/129) | 2021-04-26 | merged | BUGFIX: Diffractometer responds to energy PV updates
@@ -92,6 +98,13 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[af126bd](https://github.com/bluesky/hklpy/commit/af126bdc60cca472a9fd3d4774555d77f8e341dc) | 2021-04-28 | REL: v0.3.16
+[23a586c](https://github.com/bluesky/hklpy/commit/23a586c57ebd465ab04ea456e5344c8900fe0536) | 2021-04-28 | REL: v0.3.16rc2
+[ba477c3](https://github.com/bluesky/hklpy/commit/ba477c3c380a55405475e1bcf4db6113becf41da) | 2021-04-28 | DOC v0.3.16 release imminent
+[f775add](https://github.com/bluesky/hklpy/commit/f775add382e986f708d3becbb1bded9f246aa5ad) | 2021-04-28 | DOC
+[29e1d83](https://github.com/bluesky/hklpy/commit/29e1d83efb9dd793082d0916b4a9e8b6ac707084) | 2021-04-28 | DOC
+[fe4591c](https://github.com/bluesky/hklpy/commit/fe4591c673320cbc70b997861d28af3319672ad2) | 2021-04-28 | Merge pull request #135 from bluesky/0.3.16-release-notes
+[bcf2bc5](https://github.com/bluesky/hklpy/commit/bcf2bc545104a569c88e70ceefd741edceb3ecbf) | 2021-04-27 | DOC prep for v0.3.16 release
 [7fdad1b](https://github.com/bluesky/hklpy/commit/7fdad1b5a8aa33041fa99c765a88326ccdb9a3ce) | 2021-04-27 | Merge pull request #134 from bluesky/133-lint
 [8ef1e0e](https://github.com/bluesky/hklpy/commit/8ef1e0e41f37de4beabc07c90c9d0a374ea74a8b) | 2021-04-27 | FIX #133
 [0c5d364](https://github.com/bluesky/hklpy/commit/0c5d36488519eb45d629b4fbe4acc4aee49c7d62) | 2021-04-27 | Merge pull request #130 from bluesky/67_rel_scan_440
