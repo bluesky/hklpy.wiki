@@ -1,25 +1,30 @@
 ## v1.0.0
 
-* **date/time**: 2021-08-27 16:48:29.416081
-* **release**: [v1.0.0](https://github.com/bluesky/hklpy/releases/tag/v1.0.0) (**NOTE**: not yet tagged for release)
+* **date/time**: 2021-09-13 10:08:46.044335
+* **release**: [v1.0.0](https://github.com/bluesky/hklpy/releases/tag/v1.0.0)
 * **documentation**: https://blueskyproject.io/hklpy
 * **milestone**: [v1.0.0](https://api.github.com/repos/bluesky/hklpy/milestones/5)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
-[Pull Requests](#pull-requests) | 19
-[Issues](#issues) | 31
-[Commits](#commits) | 185
+[New Tags](#tags) | 2
+[Pull Requests](#pull-requests) | 21
+[Issues](#issues) | 34
+[Commits](#commits) | 202
 
 ### Tags
 
--- none --
+tag | date | commit
+-----  |  -----  |  -----
+[v1.0.0](https://github.com/bluesky/hklpy/releases/tag/v1.0.0) | 2021-09-13 | [08b087d](https://github.com/bluesky/hklpy/commit/08b087d9168ab77e0bde27bab56b5c6a4dc04524)
+[v1.0.0rc1](https://github.com/bluesky/hklpy/releases/tag/v1.0.0rc1) | 2021-09-08 | [5e5389f](https://github.com/bluesky/hklpy/commit/5e5389f7beab313ce2f4e62f0f4c0ed156270ed7)
 
 ### Pull Requests
 
 pull request | date | state | title
 -----  |  -----  |  -----  |  -----
+[#201](https://github.com/bluesky/hklpy/pull/201) | 2021-09-12 | merged | add package description
+[#199](https://github.com/bluesky/hklpy/pull/199) | 2021-09-08 | merged | update the release notes
 [#196](https://github.com/bluesky/hklpy/pull/196) | 2021-08-24 | merged | review use of kind kwarg
 [#194](https://github.com/bluesky/hklpy/pull/194) | 2021-07-30 | merged | repair CI
 [#192](https://github.com/bluesky/hklpy/pull/192) | 2021-07-29 | merged | specify calc engine as Diffractometer kwarg
@@ -44,6 +49,9 @@ pull request | date | state | title
 
 issue | date | title
 -----  |  -----  |  -----
+[#197](https://github.com/bluesky/hklpy/issues/197) | 2021-09-13 | prepare for v1.0.0 release
+[#200](https://github.com/bluesky/hklpy/issues/200) | 2021-09-12 | PyPI reports this project does not have a description
+[#198](https://github.com/bluesky/hklpy/issues/198) | 2021-09-08 | edit RELEASE NOTES for 1.0.0
 [#61](https://github.com/bluesky/hklpy/issues/61) | 2021-08-24 | check Component hinting in the examples
 [#193](https://github.com/bluesky/hklpy/issues/193) | 2021-07-30 | CI is failing
 [#188](https://github.com/bluesky/hklpy/issues/188) | 2021-07-29 | Use top-level import shortcuts in documentation and examples
@@ -80,6 +88,23 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[08b087d](https://github.com/bluesky/hklpy/commit/08b087d9168ab77e0bde27bab56b5c6a4dc04524) | 2021-09-13 | REL: v1.0.0
+[3257ce6](https://github.com/bluesky/hklpy/commit/3257ce62d7f038b40b1b2378c51e84de82b131ba) | 2021-09-13 | Merge branch 'main' of https://github.com/bluesky/hklpy into main
+[cb774df](https://github.com/bluesky/hklpy/commit/cb774dff00a572b39703d0adc7b7077c1c8683ef) | 2021-09-13 | DOC ready for v1.0.0 tag & release
+[55b2af1](https://github.com/bluesky/hklpy/commit/55b2af186dad6c41e67bb43d4792ec7960518558) | 2021-09-12 | Merge pull request #201 from bluesky/200-description
+[0a0bc4b](https://github.com/bluesky/hklpy/commit/0a0bc4b6e1b34af22e5576fe19398c9983fef8a2) | 2021-09-08 | STY #200
+[60b4dc9](https://github.com/bluesky/hklpy/commit/60b4dc9e5eba4729f118a8f35a7f98bd5ec5e0a9) | 2021-09-08 | MNT #200 add description
+[5e5389f](https://github.com/bluesky/hklpy/commit/5e5389f7beab313ce2f4e62f0f4c0ed156270ed7) | 2021-09-08 | REL: v1.0.0rc1
+[e69f4b5](https://github.com/bluesky/hklpy/commit/e69f4b5ca94797c1ee9b944ea61fe9434ab9dea2) | 2021-09-08 | Merge pull request #199 from bluesky/198-release-notes
+[32a212d](https://github.com/bluesky/hklpy/commit/32a212d65de09db3a2be35b63524f5f4a65bd6c6) | 2021-09-07 | Update RELEASE_NOTES.rst
+[c78a2cc](https://github.com/bluesky/hklpy/commit/c78a2cc9d878f8c5612c77e1ac072af632dda057) | 2021-09-07 | Update RELEASE_NOTES.rst
+[ea01f5a](https://github.com/bluesky/hklpy/commit/ea01f5a1a74e15ba98374569521068cdeafdeeee) | 2021-09-07 | DOC #199 (again)
+[1a0695f](https://github.com/bluesky/hklpy/commit/1a0695fbecc86d20337a586291f4f521b44d5f85) | 2021-09-07 | Update RELEASE_NOTES.rst
+[2e46e7c](https://github.com/bluesky/hklpy/commit/2e46e7ce76935d3d439154e29f689a203d29b4e9) | 2021-09-07 | Update RELEASE_NOTES.rst
+[883eecf](https://github.com/bluesky/hklpy/commit/883eecfb66c072f2ccdea922e36b79ab1aff99c1) | 2021-09-07 | Update RELEASE_NOTES.rst
+[133ce62](https://github.com/bluesky/hklpy/commit/133ce62fad008e8e5497e630f401cd355102b983) | 2021-09-07 | Update RELEASE_NOTES.rst
+[0e549b0](https://github.com/bluesky/hklpy/commit/0e549b089fdf940f769fc9f515de3193e12f3a1a) | 2021-09-07 | Update RELEASE_NOTES.rst
+[1780d49](https://github.com/bluesky/hklpy/commit/1780d49a7c17969812d17f4f2aa4fc37e59e4fe7) | 2021-09-07 | DOC #198 from GitHub history
 [cfb7227](https://github.com/bluesky/hklpy/commit/cfb7227ecb681eb870506d44c27f013aac17c4cb) | 2021-08-24 | Merge pull request #196 from bluesky/61-hinting
 [cbfeb51](https://github.com/bluesky/hklpy/commit/cbfeb51523aa8c43472ddaad21b885c836e299b8) | 2021-08-24 | MNT #61
 [feeb083](https://github.com/bluesky/hklpy/commit/feeb083b5274ea0f1d675023263fd6bd7c979ab8) | 2021-07-30 | Merge pull request #194 from bluesky/193-CI
