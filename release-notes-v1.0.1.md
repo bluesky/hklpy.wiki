@@ -1,20 +1,22 @@
 ## v1.0.1
 
-* **date/time**: 2021-09-20 10:17:00.909843
+* **date/time**: 2021-09-20 10:31:13.561277
 * **release**: [v1.0.1](https://github.com/bluesky/hklpy/releases/tag/v1.0.1)
 * **documentation**: https://blueskyproject.io/hklpy
 * **milestone**: [v1.0.1](https://api.github.com/repos/bluesky/hklpy/milestones/9)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
+[New Tags](#tags) | 1
 [Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 5
-[Commits](#commits) | 18
+[Commits](#commits) | 21
 
 ### Tags
 
--- none --
+tag | date | commit
+-----  |  -----  |  -----
+[v1.0.1](https://github.com/bluesky/hklpy/releases/tag/v1.0.1) | 2021-09-20 | [b7b96da](https://github.com/bluesky/hklpy/commit/b7b96da9f0622e81df78e162c7561e624d9ab1ea)
 
 ### Pull Requests
 
@@ -39,6 +41,9 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[b7b96da](https://github.com/bluesky/hklpy/commit/b7b96da9f0622e81df78e162c7561e624d9ab1ea) | 2021-09-20 | REL: v1.0.1
+[bce6e60](https://github.com/bluesky/hklpy/commit/bce6e60dc27dfa9b2434ba04002fc520f3f621f7) | 2021-09-20 | REL: v1.0.1
+[4f09bc4](https://github.com/bluesky/hklpy/commit/4f09bc43704f905f14fadde5c6706913d63f046b) | 2021-09-20 | DOC v1.0.1 release
 [362bc40](https://github.com/bluesky/hklpy/commit/362bc4009590129e152f885b27386397e1b8d5fd) | 2021-09-19 | Merge pull request #207 from bluesky/195-max_forward_iterations
 [c04df81](https://github.com/bluesky/hklpy/commit/c04df817fcca0e3fc7a60af2eec5c1e40f7e869a) | 2021-09-18 | STY #208 flake8
 [7f74991](https://github.com/bluesky/hklpy/commit/7f749916cbedbd6e03b231b71460636fe1d6e032) | 2021-09-16 | STY #172
